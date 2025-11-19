@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.n{
+    background-color: #98ecec;
+    width: 250px;
+    height: 400px;
+    border: 2px solid rgb(77, 30, 165);
+    border-radius: 10px;
+    margin: 30px auto;
+}
+
+.n1{
+    background-color: bisque;
+    border: 1px solid;
+    border-radius: 10px;
+    width: fit-content;
+    margin: 10px auto;
+}
+
+.n2{
+    text-align: center;
+}
+
+.n3{
+    text-align: center;
+}
+
+hr{
+    width: 80%;
+    margin: auto;
+    margin-top: 2px;
+    border-width: 2px;
+    border-color: rgb(229, 207, 248);
+}
+
+.id{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+table{
+    margin: auto;
+    margin-top: 15px;
+    width: 80%;
+}
